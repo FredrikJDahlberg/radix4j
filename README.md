@@ -28,7 +28,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.FredrikJDahlberg:radix4j:<tag>'
+    implementation 'com.github.FredrikJDahlberg.radix4j:radix4j:<tag>'
 }
 ```
 
@@ -77,7 +77,7 @@ ASCII characters, and sessions are numbered 0 to 255 by the caller.
 
 ```groovy
 dependencies {
-    implementation 'com.github.FredrikJDahlberg:radix4j-clordid:<tag>'
+    implementation 'com.github.FredrikJDahlberg.radix4j:radix4j-clordid:<tag>'
 }
 ```
 
