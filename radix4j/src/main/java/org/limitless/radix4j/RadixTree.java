@@ -1064,7 +1064,7 @@ public class RadixTree {
     }
 
     private void freeNode(final Node node) {
-        if (root.address() == node.address()) {
+        if (root.equals(node)) {
             root.header(0, false, 0);
         } else {
             --allocatedNodes;
