@@ -329,7 +329,7 @@ argument and the occasional doubling of the path stack in very deep trees.
 Dependencies
 ------------
 
-* [fsmp4j](https://github.com/fredrikjdahlberg/fsmp4j) — off-heap fixed-size memory pool (`com.github.FredrikJDahlberg:fsmp4j:v1.0.8`, from JitPack)
+* [fsmp4j](https://github.com/fredrikjdahlberg/fsmp4j) — off-heap fixed-size memory pool (`com.github.FredrikJDahlberg:fsmp4j:v1.1.0`, from JitPack)
 
 Build
 -----
